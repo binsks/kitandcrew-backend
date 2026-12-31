@@ -1,0 +1,27 @@
+venv/
+env/
+
+__pycache__/
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# Database
+db.sqlite3
+
+# Media files
+media/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
